@@ -11,11 +11,11 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3601
+! Entries: 3602
 !
 ! Expires: 1 hour
 !
-! Updated: 2026.10.23
+! Updated: 2026.11.18
 !
 ! MIT License
 !
@@ -1670,7 +1670,8 @@ gamcore.com###thgir
 ## The Binding of Isaac
 bindingofisaacrebirth.gamepedia.com###siderail_bindingofisaacre_gamepedia
 
-# Genius
+# Genius (lyrics)
+genius.com##[class^="sc-"],[class*=" sc-"]
 genius.com##.optanon-alert-box-wrapper
 genius.com##.optanon-alert-box-bg
 
