@@ -7,15 +7,15 @@
 !      |_| \_|___\____|_| |_| |_| /____|_| \_|_____|_| \_\\___/      !
 !                                                                    !
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-! Title: NIGHTZNERO - Cosmetic Rules
+! Title: 𝙉𝙄𝙂𝙃𝙏𝙕𝙉𝙀𝙍𝙊 - Cosmetic Rules
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3604
+! Entries: 3606
 !
 ! Expires: 1 hour
 !
-! Updated: 2026.11.20
+! Updated: 2026.11.28
 !
 ! MIT License
 !
@@ -3392,6 +3392,11 @@ terabox.com##.view-box
 # The North Face
 @@||static.thenorthface.*^$domain=thenorthface.com|thenorthface.eu|thenorthface.co.uk|thenorthface.pl|
 ! Blocked by DuckDuckGo Tracker Radar
+
+# The Porn Dude
+! "Deals" ⤵
+theporndude.com##.deals-tab
+theporndude.com##.socials-item-extension
 
 # The Weather Channel
 ! Cookie notification ⤵
