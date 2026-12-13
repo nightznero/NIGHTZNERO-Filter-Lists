@@ -11,7 +11,7 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3610
+! Entries: 3624
 !
 ! Expires: 1 hour
 !
@@ -3105,7 +3105,23 @@ roblox.com###upgrade-now-button
 ! App ⤵
 roblox.com##.app-bumper
 
-# Rule34
+# Rule34.dev <14>
+app.rule34.dev##.footer-brand-actions
+app.rule34.dev##.footer-cta-primary
+app.rule34.dev##.footer-cta-secondary
+app.rule34.dev##.monetization_headerUpgradeBtn__uy_17
+app.rule34.dev##.TrafficStarsAds_*
+app.rule34.dev##.TrafficStarsAds_banner__nc2Sn
+app.rule34.dev##.TrafficStarsAds_bannerStripMobileOnly__XXCgl
+app.rule34.dev##.TrafficStarsAds_feedNative__BEYR6
+app.rule34.dev##.TrafficStarsAds_footer__tpK2q
+app.rule34.dev##.TrafficStarsAds_frame__5IXHd
+app.rule34.dev##.TrafficStarsAds_mobileStickyInner__S_yJS
+app.rule34.dev##.TrafficStarsAds_pauseOverlayMobileCard__BKD6c
+app.rule34.dev##.TrafficStarsAds_topBanner__F_y1c
+app.rule34.dev##.TrafficStarsAds_tripleBannerSection__lupMh
+
+# Rule34.xxx
 rule34.xxx###post-view > div.sidebar:first-child > a:nth-child(2)
 rule34.xxx###right-col > div.flexi:first-child > div.sidebarRight.verticalFlexWithMargins:last-child
 rule34.xxx###right-col > div.flexi:nth-child(2) > div.sidebarRight.verticalFlexWithMargins:last-child
