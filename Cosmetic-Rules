@@ -11,7 +11,7 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3609
+! Entries: 3610
 !
 ! Expires: 1 hour
 !
@@ -3057,6 +3057,7 @@ reddit.com##DIV._1b1Jalg2nxA_Z-BjKXRfAV
 ||redgifs.com/assets/js/goCtrl.js$important
 redgifs.com##.liveAdButton
 ! RedGifs "Cams" ⤵
+redgifs.com##.camsTabLink
 redgifs.com##.burgerMenuNav > li.burgerMenuItem:nth-of-type(1) > .menuItem
 ! RedGifs "app" ⤵
 redgifs.com##.burgerMenuNav > li.burgerMenuItem:nth-of-type(3) > .menuItem
