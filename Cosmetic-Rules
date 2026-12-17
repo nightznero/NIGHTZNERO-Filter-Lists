@@ -11,7 +11,7 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3628
+! Entries: 3630
 !
 ! Expires: 1 hour
 !
@@ -3620,6 +3620,12 @@ vk.com##.ads_ads_box*.ver.repeat_ver.size_site
 
 # Vocal.media
 @@||res.cloudinary.com/jerrick/image/upload/d_*.jpg$domain=vocal.media|
+
+# WAiNK in public (GTA VI)
+! "Help" ⤵
+wainkinpublic.com###help
+! "Install" ⤵
+wainkinpublic.com###install-shortcut
 
 # WallpaperPlay
 wallpaperplay.com##.cc-window.cc-banner.cc-type-info.cc-theme-edgeless.cc-bottom.cc-color-override-*
