@@ -11,11 +11,11 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3630
+! Entries: 3631
 !
 ! Expires: 1 hour
 !
-! Updated: 2026.12.17
+! Updated: 2026.12.21
 !
 ! MIT License
 !
@@ -1019,6 +1019,10 @@ androidauthority.com##.e_tc
 androidauthority.com##.e_e.e_Nj
 ! "Play Store in our newsletters" ⤵
 androidauthority.com##.e_fc.e_Jo
+
+# APKCombo
+! "Install with the APKCombo app" ⤵
+apkcombo.com##.akdl-appcard
 
 # APKMirror.com
 apkmirror.com##DIV#adtester-container-125.ains.ains-24.ains-has-label.ains-apkm_release_page_top[data-ai='WzI0LDAsImFwa21fcmVsZWFzZV9wYWdlX3RvcCIsIiIsMV0=']
