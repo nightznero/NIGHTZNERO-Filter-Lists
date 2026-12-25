@@ -11,11 +11,11 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3633
+! Entries: 3635
 !
 ! Expires: 1 hour
 !
-! Updated: 2026.12.23
+! Updated: 2026.12.25
 !
 ! MIT License
 !
@@ -1116,6 +1116,9 @@ boonga.pl##.ec-fixed.ec-icon.ec-double-btn
 @@||search.brave.com^$ghide
 @@||search.brave.com/api/$first-party
 search.brave.com#@#+js(no-fetch-if, body:browser)
+! "AI-generated answer. Please verify critical facts" ⤵
+search.brave.com##.ask-ai-disclaimer
+search.brave.com##.chatllm-disclaimer
 ! Settings - Go to Premium ⤵
 search.brave.com##.premium-cta
 
