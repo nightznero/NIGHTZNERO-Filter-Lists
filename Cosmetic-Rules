@@ -11,15 +11,15 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3640
+! Entries: 3641
 !
 ! Expires: 1 hour
 !
-! Updated: 2026.12.29
+! Updated: 2026.12.30
 !
 ! MIT License
 !
-! Copyright (c) 2026 NIGHTZNERO
+! Copyright (c) 2027 NIGHTZNERO
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 # Fanboy missing elements
 #@#/puzzle_captcha.min.js
@@ -2869,6 +2869,8 @@ mobdisc.com##.btn-prem
 # Perfumy.pl
 perfumy.pl##DIV.bars_bottom.bars
 perfumy.pl##DIV.footer_settings.container.d-md-flex.justify-content-md-between.align-items-md-center.mb-md-4
+! "To warto sprawdzić" (history literally) ⤵
+perfumy.pl##div.--initialized
 ! Opinions widget ⤵
 perfumy.pl###opinions_badge
 
