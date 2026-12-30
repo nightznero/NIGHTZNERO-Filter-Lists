@@ -11,7 +11,7 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3641
+! Entries: 3652
 !
 ! Expires: 1 hour
 !
@@ -1575,6 +1575,22 @@ leagueoflegends.fandom.com##.wds-banner-notification__text
 leagueoflegends.fandom.com##.wds-banner-notification.wds-message.notify
 leagueoflegends.fandom.com###\35 b2d1649b2-188-1
 leagueoflegends.fandom.com###\35 bbe13967e-188-1
+
+# File uploader front-end's (Julia-Roman -> mald-entertainment-studio) <11rules|15domains>
+! Domains owned by mald-entertainment-studio ⤵
+kappalol.com,kappa.gay,kappa.soy,failed.gay,agraelus.gay##.support-btn
+! Domains other ⤵
+potat.gay##.support-btn
+potat.irish##.support-btn
+i.spanix.team##.support-btn
+imgur.gay##.support-btn
+puppy.wf##.support-btn
+otag.party##.support-btn
+! Dead OG domains ⤵
+||i.supa.codes^$important,all
+||kappa.lol^$important,all
+||gachi.gay^$important,all
+||femboy.beauty^$important,all
 
 # FileCr.com
 ! Private Category "E-Books" ⤵
