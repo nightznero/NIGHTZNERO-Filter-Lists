@@ -15,7 +15,7 @@
 !
 ! Expires: 1 hour
 !
-! Updated: 2026.12.30
+! Updated: 2027.01.01
 !
 ! MIT License
 !
@@ -3478,7 +3478,9 @@ theresanaiforthat.com##.short_description
 tinder.com##.Pos\(f\).Start\(0\).End\(0\).Z\(2\).Bxsh\(\$bxsh-4-way-spread\).B\(0\).Bgc\(\#fff\).C\(\$c-secondary\)
 
 # TikTok
-tiktok.com###main > div.jsx-4200132659.cookie-banner:last-child
+tiktok.com###main > div.cookie-banner
+! "On XYZ we’re updating our Terms (Terms of Service and Business Terms) and Privacy Policy" top pop-up
+tiktok.com##.e1kawoig9
 
 # TikTok ModCloud [tigr1234566 - Dmitry Nechiporenko]
 @@||opendesktop.org/dl$domain=opendesktop.org|
