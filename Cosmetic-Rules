@@ -11,11 +11,11 @@
 !
 ! Description: My Cosmetic Rules migrated from AdGuard to dis list| ADG - "$strict-first-party<$strict1p>,$strict-third-party<$strict3p>,$third-party<$3p>,$document<$doc>,$stylesheet<$css>,$subdocument<$frame>,$elemhide<$ehide>,$generichide<$ghide>" "stealth=searchqueries|donottrack|3p-cookie|1p-cookie|3p-cache|3p-auth|webrtc|push|location|flash|java|referrer|useragent|ip|xclientdata|dpi|" "/(^\|.+\.)randomsite\.(com\|org)\$/"
 !
-! Entries: 3652
+! Entries: 3653
 !
 ! Expires: 1 hour
 !
-! Updated: 2027.01.01
+! Updated: 2027.01.02
 !
 ! MIT License
 !
@@ -3642,6 +3642,8 @@ metamorphe.vercel.app##.btn-support
 
 # VexFile (File hosting service)
 vexfile.com###double_banner_container_1
+! Top ad ⤵
+vexfile.com##.vexfile_com_1050x336_billboard_lower_responsive
 
 # Vimeo.com
 ! "Upgrade" Vimeo Advanced (Pro) ⤵
